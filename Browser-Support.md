@@ -3,7 +3,7 @@
 * Chrome
 * Edge 
 
-We do not support IE11 or Safari. This does not mean those browsers won't work with docTag. But some features are not available.
+We do not support _IE11_ or _Safari_. This does not mean those browsers won't work with docTag. But some features are not available.
 
 At the moment we are aware of 2 features which wont work in IE11 or Safari.
 1. The HTML5 datepicker - Comfortably picking a date is not possible here. You need to manually enter a value like this: YYYY-MM-DD 
